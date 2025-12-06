@@ -1,2 +1,3 @@
 FROM python:3.10-slim
 EXPOSE 8000
+CMD["bash"]
